@@ -121,7 +121,24 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 .tile.two iframe{loading:eager}
 .tile .video-crop{background:#050505}
 .tile .video-crop iframe{display:block;will-change:transform}
-\n</style></head>
+\n
+/* Hide YouTube title/branding and player controls inside the gallery frames */
+.tile .video-crop{isolation:isolate}
+.tile .video-crop iframe{pointer-events:none!important}
+.tile .video-crop:before,.tile .video-crop:after{
+ content:"";position:absolute;left:0;right:0;z-index:5;pointer-events:none
+}
+.tile .video-crop:before{
+ top:0;height:58px;
+ background:linear-gradient(to bottom,#050505 0%,rgba(5,5,5,.92) 30%,rgba(5,5,5,0) 100%)
+}
+.tile .video-crop:after{
+ bottom:0;height:76px;
+ background:linear-gradient(to top,#050505 0%,rgba(5,5,5,.9) 28%,rgba(5,5,5,0) 100%)
+}
+.tile small{z-index:6;pointer-events:none}
+
+</style></head>
 <body><div class="wrap">
 <header>
 <a class="brand" href="../" aria-label="MEMORIEXEE home"><img class="brand-logo" src="../assets/memoriexee-mark.svg" alt=""><span class="brand-name">MEMORIE<span>XEE</span></span></a>
@@ -130,7 +147,7 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 </header>
 <main>
 <section class="hero"><div><div class="kicker">A WORLD OF DIGITAL CREATIONS</div><h1>EXPLORE</h1><div class="script">My Digital World</div><p class="intro">Discover my websites, apps and creative projects — each one built from an idea, a little curiosity and the desire to create something of my own.</p><a class="cta" href="#projects">Start Exploring <span>→</span></a></div>
-<div class="visual" aria-label="Three separate long-form videos with coding, dark hacker screens and laptop hacking atmosphere"><div class="tile one"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/ZHQaUvkk4eQ?autoplay=1&mute=1&loop=1&playlist=ZHQaUvkk4eQ&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3" title="Night shift programming dark hacker room" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>NIGHT CODING / 01</small></div><div class="tile two"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/zjLi746wH7Y?autoplay=1&mute=1&loop=1&playlist=zjLi746wH7Y&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3" title="Inside a hacker screen coding simulation" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>HACKER SCREEN / 02</small></div><div class="tile three"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/iiXZDTlt1pg?autoplay=1&mute=1&loop=1&playlist=iiXZDTlt1pg&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3" title="How to build a laptop for ethical hacking" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>HACKER LAPTOP / 03</small></div><div class="visual-label">BUILT WITH CURIOSITY · 2026</div></div></div></section>
+<div class="visual" aria-label="Three separate long-form videos with coding, dark hacker screens and laptop hacking atmosphere"><div class="tile one"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/ZHQaUvkk4eQ?autoplay=1&mute=1&loop=1&playlist=ZHQaUvkk4eQ&controls=0&disablekb=1&fs=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3&showinfo=0" title="Night shift programming dark hacker room" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>NIGHT CODING / 01</small></div><div class="tile two"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/zjLi746wH7Y?autoplay=1&mute=1&loop=1&playlist=zjLi746wH7Y&controls=0&disablekb=1&fs=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3&showinfo=0" title="Inside a hacker screen coding simulation" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>HACKER SCREEN / 02</small></div><div class="tile three"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/iiXZDTlt1pg?autoplay=1&mute=1&loop=1&playlist=iiXZDTlt1pg&controls=0&disablekb=1&fs=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3&showinfo=0" title="How to build a laptop for ethical hacking" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>HACKER LAPTOP / 03</small></div><div class="visual-label">BUILT WITH CURIOSITY · 2026</div></div></div></section>
 <div class="strip"><span>01 / WEBSITES</span><span>02 / APPS & TOOLS</span><span>03 / CREATIVE WORK</span><span>04 / EXPERIMENTS</span></div>
 <section class="projects" id="projects"><div class="section-top"><h2>My Projects</h2><p>A COLLECTION OF THINGS I'VE MADE</p></div><div class="filters"><a href="#projects">All</a><a href="#websites">Websites</a><a href="#apps">Apps</a><a href="#creative">Projects</a><a href="#experiments">Others</a></div>
 <div id="websites" class="project"><div class="thumb"><span>☏</span></div><div><div class="meta">WEBSITE / SOCIAL PLATFORM</div><h3>Hola People</h3><p>A simple stranger-chat platform designed to help people meet, connect and start conversations online.</p></div><a class="visit" href="https://holapeople2.github.io/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a></div>
