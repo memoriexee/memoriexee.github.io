@@ -171,6 +171,39 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 .tile.two:after{animation-duration:4.2s;animation-delay:-.6s}
 .tile.three:after{animation-duration:5.1s;animation-delay:-2.7s}
 
+
+
+/* Final gallery fix: keep photo backgrounds visible and draw only a thin moving yellow border */
+.visual .tile{
+ position:absolute!important;
+ overflow:visible!important;
+ border:1px solid rgba(255,255,255,.22)!important;
+ background-size:cover!important;
+ background-position:center!important;
+ background-repeat:no-repeat!important;
+}
+.visual .tile:after{
+ content:""!important;
+ position:absolute!important;
+ inset:-3px!important;
+ z-index:8!important;
+ pointer-events:none!important;
+ border:0!important;
+ border-radius:3px!important;
+ padding:2px!important;
+ background:conic-gradient(from var(--frame-angle,0deg),transparent 0deg 245deg,var(--yellow) 285deg,#fffca0 315deg,var(--yellow) 335deg,transparent 360deg)!important;
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0)!important;
+ -webkit-mask-composite:xor!important;
+ mask-composite:exclude!important;
+ animation:frameOrbit 4.2s linear infinite!important;
+ filter:drop-shadow(0 0 6px rgba(244,239,50,.8))!important;
+}
+.visual .tile.one:after{animation-duration:4.8s!important;animation-delay:-1.5s!important}
+.visual .tile.two:after{animation-duration:4.2s!important;animation-delay:-.6s!important}
+.visual .tile.three:after{animation-duration:5.1s!important;animation-delay:-2.7s!important}
+.visual .tile:before{z-index:1!important}
+.visual .tile small{z-index:9!important}
+
 </style></head>
 <body><div class="wrap">
 <header>
