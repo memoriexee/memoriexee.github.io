@@ -111,12 +111,12 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 @media(prefers-reduced-motion:reduce){.tile .video-crop iframe{visibility:hidden}}
 
 
-/* Three independent, muted, looping videos inside the original photo frames */
+/* Three independent long-form videos: coding, website design and web development */
 .tile.one,.tile.two,.tile.three{background:#050505!important;background-image:none!important}
 .tile .explore-video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:center;border:0}
 .tile small{z-index:6}
 \n
-/* Smooth playback for short vertical creative videos */
+/* Video playback settings for the three long-form web creation videos */
 .tile.one iframe,.tile.three iframe{loading:lazy}
 .tile.two iframe{loading:eager}
 .tile .video-crop{background:#050505}
@@ -130,7 +130,7 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 </header>
 <main>
 <section class="hero"><div><div class="kicker">A WORLD OF DIGITAL CREATIONS</div><h1>EXPLORE</h1><div class="script">My Digital World</div><p class="intro">Discover my websites, apps and creative projects — each one built from an idea, a little curiosity and the desire to create something of my own.</p><a class="cta" href="#projects">Start Exploring <span>→</span></a></div>
-<div class="visual" aria-label="Three short videos: 3D motion design, creative animation and digital art"><div class="tile one"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/aMLPoJSmkx8?autoplay=1&mute=1&loop=1&playlist=aMLPoJSmkx8&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3&vq=small" title="Seamless 3D motion loop" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>DISCOVER / 01</small></div><div class="tile two"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/xM-X9hCVrtI?autoplay=1&mute=1&loop=1&playlist=xM-X9hCVrtI&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3&vq=small" title="Satisfying 3D design animation" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>DESIGN / 02</small></div><div class="tile three"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/sBOwIFGmIrw?autoplay=1&mute=1&loop=1&playlist=sBOwIFGmIrw&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3&vq=small" title="Digital art creation process" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>CREATE / 03</small></div><div class="visual-label">BUILT WITH CURIOSITY · 2026</div></div></div></section>
+<div class="visual" aria-label="Three separate long-form videos about coding, website design and web development"><div class="tile one"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/LzMnsfqjzkA?autoplay=1&mute=1&loop=1&playlist=LzMnsfqjzkA&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3" title="Full stack coding course" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>CODING / 01</small></div><div class="tile two"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/zgqbS-87BlQ?autoplay=1&mute=1&loop=1&playlist=zgqbS-87BlQ&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3" title="Website design and UI UX process" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>WEBSITE DESIGN / 02</small></div><div class="tile three"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/sbMHR9K60NY?autoplay=1&mute=1&loop=1&playlist=sbMHR9K60NY&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3" title="Building and developing a modern website" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>WEB DEVELOPMENT / 03</small></div><div class="visual-label">BUILT WITH CURIOSITY · 2026</div></div></div></section>
 <div class="strip"><span>01 / WEBSITES</span><span>02 / APPS & TOOLS</span><span>03 / CREATIVE WORK</span><span>04 / EXPERIMENTS</span></div>
 <section class="projects" id="projects"><div class="section-top"><h2>My Projects</h2><p>A COLLECTION OF THINGS I'VE MADE</p></div><div class="filters"><a href="#projects">All</a><a href="#websites">Websites</a><a href="#apps">Apps</a><a href="#creative">Projects</a><a href="#experiments">Others</a></div>
 <div id="websites" class="project"><div class="thumb"><span>☏</span></div><div><div class="meta">WEBSITE / SOCIAL PLATFORM</div><h3>Hola People</h3><p>A simple stranger-chat platform designed to help people meet, connect and start conversations online.</p></div><a class="visit" href="https://holapeople2.github.io/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a></div>
@@ -149,7 +149,7 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 </div>
 </footer></div></body></html>
 <style>
-/* Short-form vertical clips: keep the original gallery frames and avoid oversized iframe cropping */
-.tile .video-crop iframe{width:100%!important;height:100%!important;left:0!important;top:0!important;transform:none!important;object-fit:cover}
+/* Keep the original gallery frames; crop horizontal video footage cleanly */
+.tile .video-crop iframe{width:382%!important;height:100%!important;left:50%!important;top:0!important;transform:translateX(-50%)!important}
 .tile .video-crop{background:#050505}
 </style>
