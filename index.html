@@ -178,6 +178,35 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 .footer-bottom{flex-direction:column!important;align-items:flex-start!important;padding:14px 22px!important;line-height:1.6}
 }
 </style>
+
+<style id="homepage-headline-letter-dash">
+/* Yellow light passes through every character one by one; EVAN gets a white light */
+.headline-letter-sweep .sweep-char{
+ display:inline-block;
+ color:inherit;
+ background-image:linear-gradient(105deg,currentColor 0%,currentColor 38%,var(--yellow) 47%,#fffbd2 50%,var(--yellow) 53%,currentColor 62%,currentColor 100%);
+ background-size:260% 100%;
+ background-position:100% 0;
+ background-repeat:no-repeat;
+ -webkit-background-clip:text;
+ background-clip:text;
+ -webkit-text-fill-color:transparent;
+ animation:homepageLetterDash 12s linear infinite;
+ animation-delay:calc(var(--i) * .38s);
+}
+.headline-letter-sweep .sweep-char.white-sweep{
+ background-image:linear-gradient(105deg,currentColor 0%,currentColor 38%,#fff 47%,#fff 53%,currentColor 62%,currentColor 100%);
+}
+@keyframes homepageLetterDash{
+ 0%,5%{background-position:100% 0}
+ 12%{background-position:-100% 0}
+ 100%{background-position:-100% 0}
+}
+@media(prefers-reduced-motion:reduce){
+ .headline-letter-sweep .sweep-char{animation:none;background-image:none;-webkit-text-fill-color:currentColor}
+}
+</style>
+
 </head>
 <body>
 <header>
@@ -191,7 +220,7 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 <div class="hero-inner">
 <div class="kicker"><i></i> <span class="welcome-glow">WELCOME TO MY OPEKKHA WORLD</span></div>
 <!-- MEMORIEXEE visible glow animation -->
-<h1><span class="line">I'M NAYEEM</span><span class="line"><span class="accent">EVAN.</span> THIS IS</span><span class="line">YOUR MEMORIES.</span></h1>
+<h1 class="headline-letter-sweep"><span class="line"><span class="sweep-char" style="--i:0">I</span><span class="sweep-char" style="--i:1">&#39;</span><span class="sweep-char" style="--i:2">M</span> &nbsp; <span class="sweep-char" style="--i:3">N</span><span class="sweep-char" style="--i:4">A</span><span class="sweep-char" style="--i:5">Y</span><span class="sweep-char" style="--i:6">E</span><span class="sweep-char" style="--i:7">E</span><span class="sweep-char" style="--i:8">M</span></span><span class="line"><span class="accent"><span class="sweep-char white-sweep" style="--i:9">E</span><span class="sweep-char white-sweep" style="--i:10">V</span><span class="sweep-char white-sweep" style="--i:11">A</span><span class="sweep-char white-sweep" style="--i:12">N</span><span class="sweep-char white-sweep" style="--i:13">.</span></span> &nbsp; <span class="sweep-char" style="--i:14">T</span><span class="sweep-char" style="--i:15">H</span><span class="sweep-char" style="--i:16">I</span><span class="sweep-char" style="--i:17">S</span> &nbsp; <span class="sweep-char" style="--i:18">I</span><span class="sweep-char" style="--i:19">S</span></span><span class="line"><span class="sweep-char" style="--i:20">Y</span><span class="sweep-char" style="--i:21">O</span><span class="sweep-char" style="--i:22">U</span><span class="sweep-char" style="--i:23">R</span> &nbsp; <span class="sweep-char" style="--i:24">M</span><span class="sweep-char" style="--i:25">E</span><span class="sweep-char" style="--i:26">M</span><span class="sweep-char" style="--i:27">O</span><span class="sweep-char" style="--i:28">R</span><span class="sweep-char" style="--i:29">I</span><span class="sweep-char" style="--i:30">E</span><span class="sweep-char" style="--i:31">S</span><span class="sweep-char" style="--i:32">.</span></span></h1>
 <p class="hero-copy">I am none of yours, nor am I someone close to you — I am someone from far, far away! I am a strange human, born from its memories! You have no path to reach me, nor are you capable of crossing it.</p>
 <div class="actions"><a class="btn btn-primary" href="portfolio/">Explore my world <span>↗</span></a><a class="btn btn-secondary" href="about.html">Discover more <span>↓</span></a></div>
 </div>
