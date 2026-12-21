@@ -148,6 +148,29 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 .tile:before{z-index:1}
 .tile small{z-index:6}
 
+
+
+/* Restore the clearly visible moving yellow dash around every photo frame */
+.tile:after{
+ content:"";
+ position:absolute;
+ inset:-3px;
+ z-index:4;
+ pointer-events:none;
+ border:2px solid transparent;
+ border-radius:3px;
+ padding:0;
+ background:linear-gradient(#080808,#080808) padding-box,
+   conic-gradient(from var(--frame-angle,0deg),transparent 0deg 245deg,var(--yellow) 285deg,#fffca0 315deg,var(--yellow) 335deg,transparent 360deg) border-box;
+ -webkit-mask:none;
+ mask:none;
+ animation:frameOrbit 4.2s linear infinite;
+ filter:drop-shadow(0 0 6px rgba(244,239,50,.8));
+}
+.tile.one:after{animation-duration:4.8s;animation-delay:-1.5s}
+.tile.two:after{animation-duration:4.2s;animation-delay:-.6s}
+.tile.three:after{animation-duration:5.1s;animation-delay:-2.7s}
+
 </style></head>
 <body><div class="wrap">
 <header>
