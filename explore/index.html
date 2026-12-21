@@ -14,9 +14,42 @@ header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:
 .project{display:grid;grid-template-columns:210px 1fr 150px;gap:28px;align-items:center;padding:22px 0;border-top:1px solid var(--line);transition:.2s}.project:hover{padding-left:10px}.thumb{height:120px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 65% 35%,#6d35b6,#201334 50%,#09080d);border:1px solid rgba(155,85,255,.35)}.thumb:before{content:"";position:absolute;width:100px;height:100px;border:1px solid #c28aff80;border-radius:50%;box-shadow:0 0 40px #9b55ff70}.thumb span{font-size:37px;color:#e5caff;text-shadow:0 0 25px #b875ff;z-index:1}.meta{font:9px var(--mono);letter-spacing:.16em;color:var(--purple);text-transform:uppercase}.project h3{font-size:clamp(22px,3vw,32px);letter-spacing:-.06em;margin:8px 0}.project p{font-size:11px;color:var(--muted);line-height:1.8;margin:0;max-width:550px}.visit{justify-self:end;border:1px solid rgba(241,237,54,.6);border-radius:30px;padding:11px 17px;color:var(--yellow);font:10px var(--mono);transition:.2s}.visit:hover{background:var(--yellow);color:#080808}.emptyline{padding:28px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.8}.emptyline strong{color:var(--fg)}
 .closing{margin:100px 0 70px;text-align:center;padding:55px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.closing .kicker{margin-bottom:20px}.closing h2{font-size:clamp(32px,6vw,70px);line-height:1;letter-spacing:-.075em;margin:0}.closing h2 span{color:var(--yellow)}footer{border-top:1px solid var(--line);padding:25px 0 35px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font:9px var(--mono);letter-spacing:.12em}
 @media(max-width:760px){.wrap{width:calc(100% - 34px)}header{height:auto;min-height:72px;flex-wrap:wrap;padding:17px 0}nav{width:100%;order:2;justify-content:space-between;gap:10px;padding-top:13px;font-size:10px}.hero{grid-template-columns:1fr;padding:65px 0 55px;gap:20px}.hero h1{font-size:clamp(68px,17vw,110px)}.visual{height:330px;transform:scale(.86);margin:-5px -25px}.tile{height:230px;width:120px}.visual:before{width:250px;height:250px}.visual:after{width:310px;height:310px}.strip span:nth-child(3){display:none}.projects{padding-top:65px}.section-top{display:block}.section-top p{margin-top:10px}.project{grid-template-columns:105px 1fr;gap:15px;padding:18px 0}.thumb{height:100px}.visit{grid-column:2;justify-self:start;margin-top:-3px}.closing{margin:70px 0 50px;padding:42px 0}footer{flex-direction:column}}@media(max-width:390px){nav{font-size:9px}.project{grid-template-columns:85px 1fr}.thumb{height:88px}.project p{font-size:10px}}
+
+/* Shared MEMORIEXEE site chrome and palette */
+:root{--bg:#080808;--fg:#f2f1ee;--muted:#aaa9a4;--yellow:#f4ef32;--line:rgba(255,255,255,.13);--mono:'DM Mono',monospace;--sans:'Manrope',Arial,sans-serif;--purple:#f4ef32}
+body:before{background:transparent}
+header{height:64px;position:absolute;z-index:10;top:16px;left:50%;transform:translateX(-50%);width:min(1450px,calc(100% - 9.2vw));padding:0 18px;display:flex;align-items:center;justify-content:space-between;border:1px solid #ffffff20;border-radius:18px;background:rgba(14,14,14,.76);backdrop-filter:blur(18px);box-shadow:0 12px 50px #0008}
+.brand{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:800;letter-spacing:.04em;white-space:nowrap}.brand-logo{width:36px;height:36px;display:block;flex:0 0 auto;filter:drop-shadow(0 0 8px rgba(244,239,50,.16))}.brand-name span{color:var(--yellow)}
+nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;color:#bdbdb9}nav a{font-size:12px;font-weight:600;color:#bdbdb9;transition:.25s}nav a:hover,nav a.active{color:#fff}nav a.active:before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:#f04b62;box-shadow:0 0 12px #f04b62}
+.header-cta{background:var(--yellow);color:#101010;padding:12px 18px;border-radius:13px;font-size:12px;font-weight:800;transition:.25s}.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 25px #f4ef3240}
+.hero{padding-top:120px}
+.visual:before{box-shadow:0 0 90px rgba(244,239,50,.08),inset 0 0 50px rgba(244,239,50,.04);border-color:#f4ef324d}
+.one{background:radial-gradient(circle at 50% 35%,#4b4b25,#17170f 48%,#070707);color:var(--yellow)}
+.two{background:radial-gradient(circle at 55% 30%,#4a460b,#171608 50%,#070707);color:var(--yellow)}
+.three{background:radial-gradient(circle at 50% 35%,#353535,#101010 50%,#070707);color:#e5e4dd}
+.thumb{background:radial-gradient(circle at 65% 35%,#49451b,#201f12 50%,#090909);border:1px solid #f4ef3240}
+.thumb:before{border-color:#f4ef3280;box-shadow:0 0 40px #f4ef3240}.thumb span{color:#f4ef32;text-shadow:0 0 25px #f4ef3270}
+.meta{color:var(--yellow)}
+.site-footer{display:block;width:100%;margin:0 0 28px;padding:0 clamp(14px,4.6vw,70px);font-family:var(--sans)}
+.footer-shell{width:100%;max-width:1450px;margin:0 auto;background:#0b0b0b;border:1.5px solid var(--yellow);border-radius:22px;overflow:hidden;box-shadow:0 18px 55px #0008}
+.footer-contact{min-height:220px;display:grid;grid-template-columns:200px minmax(0,1fr) 82px;align-items:center;gap:30px;padding:42px 48px;background:var(--yellow);color:#101010}
+.footer-contact-kicker{font-size:12px;line-height:1.5;font-weight:700;text-transform:uppercase}
+.footer-contact-title{font-size:clamp(42px,6vw,76px);line-height:1;font-weight:800;letter-spacing:-.07em;border-bottom:2px solid #101010;padding-bottom:9px;color:#101010;width:max-content;max-width:100%}
+.footer-contact-button{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#101010;color:var(--yellow);font-size:32px}
+.footer-info{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.2fr;gap:30px;padding:42px 48px;color:#eee}
+.footer-brandline{max-width:220px;font-size:30px;line-height:1.08;font-weight:800;letter-spacing:-.06em}.footer-brandline span,.footer-label{color:var(--yellow)}
+.footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:11px;font-size:12px;line-height:1.5;color:#d0d0cc}.footer-label{font-size:11px;font-weight:800;margin-bottom:9px}.footer-col a{color:#d0d0cc}.footer-col a:hover{color:var(--yellow)}.footer-socials{display:flex;gap:22px;margin-top:8px}.footer-socials a{color:var(--yellow);font-size:18px;font-weight:800}
+.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding:16px 48px;border-top:1px solid #ffffff25;color:#888;font:9px var(--mono);letter-spacing:.08em}.footer-bottom a{color:var(--yellow)}
+@media(max-width:900px){header{width:calc(100% - 28px);top:10px;height:60px;padding:0 12px}.brand{font-size:12px;gap:8px}.brand-logo{width:32px;height:32px}nav{gap:12px}nav a{font-size:10px}.header-cta{padding:10px 12px;font-size:10px}.footer-info{grid-template-columns:repeat(2,1fr);row-gap:32px}.footer-contact{grid-template-columns:150px 1fr 65px;gap:18px}.footer-contact-button{width:60px;height:60px}}
+@media(max-width:760px){.footer-contact{grid-template-columns:1fr 56px;gap:12px;padding:30px 22px}.footer-contact-kicker{grid-column:1/-1;font-size:10px}.footer-contact-title{font-size:clamp(36px,10vw,55px)}.footer-contact-button{width:52px;height:52px;font-size:25px}.footer-info{grid-template-columns:1fr 1fr;gap:28px 18px;padding:30px 22px}.footer-brandline{font-size:24px}.footer-col{font-size:11px}.footer-bottom{flex-direction:column;padding:14px 22px;font-size:8px}nav a:nth-child(3),nav a:nth-child(4){display:none}}
+@media(max-width:480px){header{border-radius:14px}.brand{font-size:10px}.brand-logo{width:29px;height:29px}nav{gap:10px}nav a{font-size:9px}.header-cta{font-size:9px;padding:9px 10px}.footer-contact{min-height:180px}}
 </style></head>
 <body><div class="wrap">
-<header><a class="brand" href="../">MEMORIEX<span>EE</span></a><nav aria-label="Main menu"><a href="../">Home</a><a href="../about.html">About</a><a href="../portfolio/">Portfolio</a><a href="../business/">Business</a><a href="../finance/">Finance</a><a class="active" href="./">Explore</a></nav></header>
+<header>
+<a class="brand" href="../" aria-label="MEMORIEXEE home"><img class="brand-logo" src="../assets/memoriexee-mark.svg" alt=""><span class="brand-name">MEMORIE<span>XEE</span></span></a>
+<nav aria-label="Main menu"><a href="../">Home</a><a href="../portfolio/">Portfolio</a><a href="../business/">Business</a><a href="../finance/">Finance</a><a class="active" href="./">Explore</a><a href="../about.html">About</a></nav>
+<a class="header-cta" href="../index.html#worlds">Explore my world ↗</a>
+</header>
 <main>
 <section class="hero"><div><div class="kicker">A WORLD OF DIGITAL CREATIONS</div><h1>EXPLORE</h1><div class="script">My Digital World</div><p class="intro">Discover my websites, apps and creative projects — each one built from an idea, a little curiosity and the desire to create something of my own.</p><a class="cta" href="#projects">Start Exploring <span>→</span></a></div>
 <div class="visual" aria-label="Abstract project artwork"><div class="tile one"><div class="symbol">✳</div><small>IDEAS / 01</small></div><div class="tile two"><div class="symbol">M</div><small>MEMORIEXEE / 02</small></div><div class="tile three"><div class="symbol">⌘</div><small>CREATE / 03</small></div><div class="visual-label">BUILT WITH CURIOSITY · 2026</div></div></section>
@@ -25,4 +58,15 @@ header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:
 <div id="websites" class="project"><div class="thumb"><span>☏</span></div><div><div class="meta">WEBSITE / SOCIAL PLATFORM</div><h3>Hola People</h3><p>A simple stranger-chat platform designed to help people meet, connect and start conversations online.</p></div><a class="visit" href="https://holapeople2.github.io/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a></div>
 <div id="apps" class="emptyline"><strong>Apps & Tools</strong> — New applications and useful tools will appear here as they are released.</div><div id="creative" class="emptyline"><strong>Creative Projects</strong> — A space for writing, design, music and other creative work.</div><div id="experiments" class="emptyline"><strong>Experiments & Labs</strong> — Small ideas, prototypes and works in progress.</div></section>
 <section class="closing"><div class="kicker">THE COLLECTION KEEPS GROWING</div><h2>Ideas become real.<br><span>One project at a time.</span></h2></section>
-</main><footer><span>© MEMORIEXEE — A WORLD OF MY OWN</span><a href="../">BACK TO HOME ↗</a></footer></div></body></html>
+</main><footer class="site-footer">
+<div class="footer-shell">
+<div class="footer-contact"><div class="footer-contact-kicker">A WORLD OF<br>MY OWN. ↗</div><a class="footer-contact-title" href="https://www.instagram.com/memoriexee/">Let's connect</a><a class="footer-contact-button" href="https://www.instagram.com/memoriexee/" aria-label="Contact on Instagram">→</a></div>
+<div class="footer-info">
+<div class="footer-brandline">A personal world for <span>curious minds.</span></div>
+<div class="footer-col"><span class="footer-label">EXPLORE</span><a href="../">Home</a><a href="../index.html#worlds">My World</a><a href="../about.html">About Me</a><a href="./">Explore Projects</a></div>
+<div class="footer-col"><span class="footer-label">MY SPACES</span><a href="../portfolio/">Portfolio</a><a href="../business/">Business</a><a href="../finance/">Finance</a></div>
+<div class="footer-col"><span class="footer-label">FOLLOW THE JOURNEY</span><span>Find me across the internet.</span><div class="footer-socials"><a href="https://www.instagram.com/memoriexee/" target="_blank" rel="noopener">ig</a><a href="#top">↑</a></div></div>
+</div>
+<div class="footer-bottom"><span>© 2026 MEMORIEXEE® — NAYEEM EVAN</span><span>MADE OF THOUGHTS. BUILT WITH INTENTION.</span><a href="#top">BACK TO TOP ↑</a></div>
+</div>
+</footer></div></body></html>
