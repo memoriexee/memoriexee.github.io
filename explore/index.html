@@ -101,6 +101,15 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 @media(max-width:760px){.hero h1:after{inset:-10px -12px}}
 @media(prefers-reduced-motion:reduce){.hero h1:after{animation:none;background:var(--yellow)}}
 
+
+/* Replace only the three existing photo surfaces with moving video; keep their exact frames and positions */
+.tile.one,.tile.two,.tile.three{background-image:none!important;background:#050505!important}
+.tile{overflow:hidden!important}
+.tile .video-crop{position:absolute;inset:0;overflow:hidden;background:#050505}
+.tile .video-crop iframe{position:absolute;top:0;left:50%;width:382%;height:100%;max-width:none;border:0;transform:translateX(-50%);pointer-events:none}
+.tile small{z-index:6}
+@media(prefers-reduced-motion:reduce){.tile .video-crop iframe{visibility:hidden}}
+
 </style></head>
 <body><div class="wrap">
 <header>
@@ -110,7 +119,7 @@ nav{display:flex;align-items:center;gap:clamp(15px,2.1vw,32px);font-size:12px;co
 </header>
 <main>
 <section class="hero"><div><div class="kicker">A WORLD OF DIGITAL CREATIONS</div><h1>EXPLORE</h1><div class="script">My Digital World</div><p class="intro">Discover my websites, apps and creative projects — each one built from an idea, a little curiosity and the desire to create something of my own.</p><a class="cta" href="#projects">Start Exploring <span>→</span></a></div>
-<div class="visual" aria-label="Abstract project artwork"><div class="tile one"><div class="symbol">✳</div><small>IDEAS / 01</small></div><div class="tile two"><div class="symbol">M</div><small>MEMORIEXEE / 02</small></div><div class="tile three"><div class="symbol">⌘</div><small>CREATE / 03</small></div><div class="visual-label">BUILT WITH CURIOSITY · 2026</div></div></section>
+<div class="visual" aria-label="Three cinematic coding videos"><div class="tile one"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/uWhy_j71kCc?autoplay=1&mute=1&loop=1&playlist=uWhy_j71kCc&controls=0&modestbranding=1&playsinline=1&start=0" title="Coding workspace video 1" allow="autoplay; encrypted-media; picture-in-picture" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>IDEAS / 01</small></div><div class="tile two"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/uWhy_j71kCc?autoplay=1&mute=1&loop=1&playlist=uWhy_j71kCc&controls=0&modestbranding=1&playsinline=1&start=3" title="Coding workspace video 2" allow="autoplay; encrypted-media; picture-in-picture" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>MEMORIEXEE / 02</small></div><div class="tile three"><div class="video-crop"><iframe src="https://www.youtube-nocookie.com/embed/uWhy_j71kCc?autoplay=1&mute=1&loop=1&playlist=uWhy_j71kCc&controls=0&modestbranding=1&playsinline=1&start=6" title="Coding workspace video 3" allow="autoplay; encrypted-media; picture-in-picture" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><small>CREATE / 03</small></div><div class="visual-label">BUILT WITH CURIOSITY · 2026</div></div></section>
 <div class="strip"><span>01 / WEBSITES</span><span>02 / APPS & TOOLS</span><span>03 / CREATIVE WORK</span><span>04 / EXPERIMENTS</span></div>
 <section class="projects" id="projects"><div class="section-top"><h2>My Projects</h2><p>A COLLECTION OF THINGS I'VE MADE</p></div><div class="filters"><a href="#projects">All</a><a href="#websites">Websites</a><a href="#apps">Apps</a><a href="#creative">Projects</a><a href="#experiments">Others</a></div>
 <div id="websites" class="project"><div class="thumb"><span>☏</span></div><div><div class="meta">WEBSITE / SOCIAL PLATFORM</div><h3>Hola People</h3><p>A simple stranger-chat platform designed to help people meet, connect and start conversations online.</p></div><a class="visit" href="https://holapeople2.github.io/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a></div>
