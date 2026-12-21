@@ -180,30 +180,33 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 </style>
 
 <style id="homepage-headline-letter-dash">
-/* Yellow light passes through every character one by one; EVAN gets a white light */
+/* Keep every character permanently visible; only a brief light streak flashes across it */
 .headline-letter-sweep .sweep-char{
  display:inline-block;
  color:inherit;
- background-image:linear-gradient(105deg,currentColor 0%,currentColor 38%,var(--yellow) 47%,#fffbd2 50%,var(--yellow) 53%,currentColor 62%,currentColor 100%);
- background-size:260% 100%;
- background-position:100% 0;
- background-repeat:no-repeat;
- -webkit-background-clip:text;
- background-clip:text;
- -webkit-text-fill-color:transparent;
  animation:homepageLetterDash 12s linear infinite;
  animation-delay:calc(var(--i) * .38s);
 }
 .headline-letter-sweep .sweep-char.white-sweep{
- background-image:linear-gradient(105deg,currentColor 0%,currentColor 38%,#fff 47%,#fff 53%,currentColor 62%,currentColor 100%);
+ color:inherit;
 }
 @keyframes homepageLetterDash{
- 0%,5%{background-position:100% 0}
- 12%{background-position:-100% 0}
- 100%{background-position:-100% 0}
+ 0%,1%{filter:none;text-shadow:none}
+ 2%{filter:brightness(1.35);text-shadow:0 0 2px currentColor,2px 0 5px currentColor,5px 0 9px currentColor}
+ 3.5%{filter:brightness(1.15);text-shadow:0 0 3px currentColor,-2px 0 6px currentColor,-5px 0 9px currentColor}
+ 5%,100%{filter:none;text-shadow:none}
+}
+.headline-letter-sweep .sweep-char.white-sweep{
+ animation-name:homepageWhiteLetterDash;
+}
+@keyframes homepageWhiteLetterDash{
+ 0%,1%{filter:none;text-shadow:none}
+ 2%{filter:brightness(1.5);text-shadow:0 0 2px #fff,2px 0 6px #fff,5px 0 10px #fff}
+ 3.5%{filter:brightness(1.25);text-shadow:0 0 3px #fff,-2px 0 6px #fff,-5px 0 10px #fff}
+ 5%,100%{filter:none;text-shadow:none}
 }
 @media(prefers-reduced-motion:reduce){
- .headline-letter-sweep .sweep-char{animation:none;background-image:none;-webkit-text-fill-color:currentColor}
+ .headline-letter-sweep .sweep-char{animation:none;filter:none;text-shadow:none}
 }
 </style>
 
