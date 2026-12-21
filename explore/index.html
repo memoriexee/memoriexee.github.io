@@ -15,6 +15,26 @@ header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:
 .closing{margin:100px 0 70px;text-align:center;padding:55px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.closing .kicker{margin-bottom:20px}.closing h2{font-size:clamp(32px,6vw,70px);line-height:1;letter-spacing:-.075em;margin:0}.closing h2 span{color:var(--yellow)}footer{border-top:1px solid var(--line);padding:25px 0 35px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font:9px var(--mono);letter-spacing:.12em}
 @media(max-width:760px){.wrap{width:calc(100% - 34px)}header{height:auto;min-height:72px;flex-wrap:wrap;padding:17px 0}nav{width:100%;order:2;justify-content:space-between;gap:10px;padding-top:13px;font-size:10px}.hero{grid-template-columns:1fr;padding:65px 0 55px;gap:20px}.hero h1{font-size:clamp(68px,17vw,110px)}.visual{height:330px;transform:scale(.86);margin:-5px -25px}.tile{height:230px;width:120px}.visual:before{width:250px;height:250px}.visual:after{width:310px;height:310px}.strip span:nth-child(3){display:none}.projects{padding-top:65px}.section-top{display:block}.section-top p{margin-top:10px}.project{grid-template-columns:105px 1fr;gap:15px;padding:18px 0}.thumb{height:100px}.visit{grid-column:2;justify-self:start;margin-top:-3px}.closing{margin:70px 0 50px;padding:42px 0}footer{flex-direction:column}}@media(max-width:390px){nav{font-size:9px}.project{grid-template-columns:85px 1fr}.thumb{height:88px}.project p{font-size:10px}}
 
+
+/* Larger hero photo gallery */
+.visual{height:560px;align-self:center;transform:translateY(-28px)}
+.visual:before{width:410px;height:410px}
+.visual:after{width:510px;height:510px}
+.tile{width:205px;height:440px}
+.one{left:3%}
+.three{right:3%}
+.two{transform:translateY(-22px)}
+@media(max-width:760px){
+ .visual{height:390px;transform:translateY(-8px) scale(.94);margin:0 -18px}
+ .visual:before{width:285px;height:285px}
+ .visual:after{width:350px;height:350px}
+ .tile{width:142px;height:300px}
+}
+@media(max-width:390px){
+ .visual{transform:translateY(-5px) scale(.86);margin:0 -25px}
+ .tile{width:130px;height:280px}
+}
+
 /* Shared MEMORIEXEE site chrome and palette */
 :root{--bg:#080808;--fg:#f2f1ee;--muted:#aaa9a4;--yellow:#f4ef32;--line:rgba(255,255,255,.13);--mono:'DM Mono',monospace;--sans:'Manrope',Arial,sans-serif;--purple:#f4ef32}
 body:before{background:transparent}
