@@ -16,6 +16,17 @@ header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:
 @media(max-width:760px){.wrap{width:calc(100% - 34px)}header{height:auto;min-height:72px;flex-wrap:wrap;padding:17px 0}nav{width:100%;order:2;justify-content:space-between;gap:10px;padding-top:13px;font-size:10px}.hero{grid-template-columns:1fr;padding:65px 0 55px;gap:20px}.hero h1{font-size:clamp(68px,17vw,110px)}.visual{height:330px;transform:scale(.86);margin:-5px -25px}.tile{height:230px;width:120px}.visual:before{width:250px;height:250px}.visual:after{width:310px;height:310px}.strip span:nth-child(3){display:none}.projects{padding-top:65px}.section-top{display:block}.section-top p{margin-top:10px}.project{grid-template-columns:105px 1fr;gap:15px;padding:18px 0}.thumb{height:100px}.visit{grid-column:2;justify-self:start;margin-top:-3px}.closing{margin:70px 0 50px;padding:42px 0}footer{flex-direction:column}}@media(max-width:390px){nav{font-size:9px}.project{grid-template-columns:85px 1fr}.thumb{height:88px}.project p{font-size:10px}}
 
 
+
+/* Animated yellow outline travelling around each photo frame */
+.tile{isolation:isolate;overflow:visible;border:0;box-shadow:none}
+.tile:after{content:"";position:absolute;inset:-2px;z-index:3;pointer-events:none;border:2px solid transparent;border-radius:2px;background:linear-gradient(var(--bg),var(--bg)) padding-box,conic-gradient(from var(--frame-angle,0deg),transparent 0deg,transparent 245deg,var(--yellow) 285deg,#fffca0 315deg,var(--yellow) 335deg,transparent 360deg) border-box;animation:frameOrbit 4.2s linear infinite;filter:drop-shadow(0 0 5px rgba(244,239,50,.6))}
+.tile.one:after{animation-duration:4.8s;animation-delay:-1.5s}
+.tile.two:after{animation-duration:4.2s;animation-delay:-.6s}
+.tile.three:after{animation-duration:5.1s;animation-delay:-2.7s}
+@keyframes frameOrbit{to{--frame-angle:360deg}}
+@property --frame-angle{syntax:"<angle>";inherits:false;initial-value:0deg}
+@media(prefers-reduced-motion:reduce){.tile:after{animation:none;border-color:var(--yellow)}}
+
 /* Larger hero photo gallery */
 .visual{height:560px;align-self:center;transform:translateY(-28px)}
 .visual:before{width:410px;height:410px}
