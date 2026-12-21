@@ -180,33 +180,41 @@ h1 .line{display:block}h1 .accent{color:var(--yellow)}
 </style>
 
 <style id="homepage-headline-letter-dash">
-/* Keep every character permanently visible; only a brief light streak flashes across it */
+/* The headline stays fully visible; a small dash travels around each character */
 .headline-letter-sweep .sweep-char{
  display:inline-block;
+ position:relative;
+ isolation:isolate;
  color:inherit;
- animation:homepageLetterDash 12s linear infinite;
- animation-delay:calc(var(--i) * .38s);
+ animation:none!important;
+ text-shadow:none!important;
+ filter:none!important;
 }
-.headline-letter-sweep .sweep-char.white-sweep{
- color:inherit;
+.headline-letter-sweep .sweep-char::after{
+ content:"";
+ position:absolute;
+ z-index:2;
+ inset:-.045em -.055em;
+ border-radius:.07em;
+ padding:1px;
+ background:conic-gradient(from 0deg,transparent 0deg 300deg,currentColor 320deg 350deg,transparent 360deg);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+ -webkit-mask-composite:xor;
+ mask-composite:exclude;
+ pointer-events:none;
+ animation:homepageCharacterOrbit 2.4s linear infinite;
+ animation-delay:calc(var(--i) * -.11s);
+ opacity:.95;
 }
-@keyframes homepageLetterDash{
- 0%,1%{filter:none;text-shadow:none}
- 2%{filter:brightness(1.35);text-shadow:0 0 2px currentColor,2px 0 5px currentColor,5px 0 9px currentColor}
- 3.5%{filter:brightness(1.15);text-shadow:0 0 3px currentColor,-2px 0 6px currentColor,-5px 0 9px currentColor}
- 5%,100%{filter:none;text-shadow:none}
+.headline-letter-sweep .sweep-char.white-sweep::after{
+ background:conic-gradient(from 0deg,transparent 0deg 300deg,#fff 320deg 350deg,transparent 360deg);
 }
-.headline-letter-sweep .sweep-char.white-sweep{
- animation-name:homepageWhiteLetterDash;
-}
-@keyframes homepageWhiteLetterDash{
- 0%,1%{filter:none;text-shadow:none}
- 2%{filter:brightness(1.5);text-shadow:0 0 2px #fff,2px 0 6px #fff,5px 0 10px #fff}
- 3.5%{filter:brightness(1.25);text-shadow:0 0 3px #fff,-2px 0 6px #fff,-5px 0 10px #fff}
- 5%,100%{filter:none;text-shadow:none}
+@keyframes homepageCharacterOrbit{
+ from{transform:rotate(0deg)}
+ to{transform:rotate(360deg)}
 }
 @media(prefers-reduced-motion:reduce){
- .headline-letter-sweep .sweep-char{animation:none;filter:none;text-shadow:none}
+ .headline-letter-sweep .sweep-char::after{animation:none;opacity:0}
 }
 </style>
 
